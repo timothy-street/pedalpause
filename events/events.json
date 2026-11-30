@@ -1,132 +1,184 @@
 {
-  "region": "Pinellas Trail: Clearwater to Tarpon Springs",
-  "updated": "2026-11-05",
   "events": [
     {
+      "address": "324 E Pine St, Tarpon Springs, FL",
+      "checked": "2026-11-30",
+      "cost": "Free",
+      "dates": [
+        {
+          "end": "2026-12-04T22:00",
+          "start": "2026-12-04T17:00"
+        }
+      ],
       "id": "tarpon-first-friday",
+      "link": "https://exploretarponsprings.com/events/list/?tribe-bar-date=2026-12-03",
+      "summary": "December's First Friday is 'There's Snow Place Like Tarpon Springs': snow slides, tree lighting at 6 p.m., Santa, live music and vendors on Tarpon Ave. The Holiday Boat Parade runs the same evening, 7 to 8:30 p.m., boats reaching Spring Bayou around 8. Free parking and shuttle 4:30 to 11 p.m. from Tarpon Tower, 905 E Martin Luther King Dr, and St. Timothy's Lutheran Church, 812 E Tarpon Ave.",
       "title": "Tarpon Springs First Friday",
       "town": "Tarpon Springs",
       "type": "Street party",
-      "dates": [
-        {
-          "start": "2026-11-06T18:00",
-          "end": "2026-11-06T22:00"
-        },
-        {
-          "start": "2026-12-04T18:00",
-          "end": "2026-12-04T22:00"
-        }
-      ],
-      "venue": "Downtown Tarpon Springs",
-      "address": "324 E Pine St, Tarpon Springs, FL",
-      "cost": "Free",
-      "summary": "Monthly evening gathering in the historic downtown on the first Friday of the month. November's theme is All That Jazz. Free parking and shuttle at the Dog/Splash Park, 508 Live Oak St, from 5:30 to 10:30 p.m.",
-      "link": "https://www.visitstpeteclearwater.com/event/tarpon-springs-first-friday/2121",
-      "checked": "2026-11-05"
+      "venue": "Downtown Tarpon Springs"
     },
     {
-      "id": "tarpon-seafood-festival-2026",
-      "title": "Tarpon Springs Seafood Festival",
+      "address": "735 Dodecanese Blvd, Tarpon Springs, FL",
+      "checked": "2026-11-30",
+      "cost": "Free",
+      "end": "2026-12-03T18:00",
+      "id": "sponge-docks-tree-lighting-2026",
+      "link": "https://exploretarponsprings.com/events/list/?tribe-bar-date=2026-12-03",
+      "start": "2026-12-03T17:30",
+      "summary": "The Merchants Association lights the Sponge Docks Christmas tree on the Dodecanese waterfront. Gather from 5 p.m.; lighting at 5:30.",
+      "title": "Sponge Docks Tree Lighting",
       "town": "Tarpon Springs",
-      "type": "Festival",
+      "type": "Tree lighting",
+      "venue": "Tarpon Springs Sponge Docks"
+    },
+    {
+      "address": "737 Louden Ave, Dunedin, FL",
+      "checked": "2026-11-30",
+      "cost": "Free",
+      "id": "dunedin-tree-lighting-2026",
+      "link": "https://www.dunedin.gov/Community/Parks-Recreation/Holidays-in-Dunedin",
+      "start": "2026-12-03T17:00",
+      "summary": "The City of Dunedin's tree lighting ceremony at City Hall. A good ride-to stop on the trail, the same evening as the Sponge Docks lighting across town.",
+      "title": "Dunedin Tree Lighting Ceremony",
+      "town": "Dunedin",
+      "type": "Tree lighting",
+      "venue": "Dunedin City Hall"
+    },
+    {
+      "address": "Craig Park, Spring Bayou, Tarpon Springs, FL",
+      "checked": "2026-11-30",
+      "cost": "Free to watch",
+      "end": "2026-12-04T20:30",
+      "id": "tarpon-holiday-boat-parade-2026",
+      "link": "https://exploretarponsprings.com/events/list/?tribe-bar-date=2026-12-03",
+      "start": "2026-12-04T19:00",
+      "summary": "The 37th annual parade of lighted boats up the Anclote River and through the bayous, reaching Spring Bayou around 8 p.m. for judging. Best viewing from Craig Park.",
+      "title": "Tarpon Springs Holiday Boat Parade",
+      "town": "Tarpon Springs",
+      "type": "Boat parade",
+      "venue": "Anclote River, Whitcomb Bayou and Spring Bayou"
+    },
+    {
+      "address": "51 Main St, Dunedin, FL",
+      "checked": "2026-11-30",
+      "cost": "Free to watch",
+      "end": "2026-12-05T21:00",
+      "id": "dunedin-holiday-boat-parade-2026",
+      "link": "https://www.dunedin.gov/Community/Parks-Recreation/Holidays-in-Dunedin",
+      "start": "2026-12-05T18:00",
+      "summary": "The 69th annual lighted boat parade. Boats launch from Marker 1 Marina at 6 p.m. and arrive at Dunedin Marina around 7 p.m. Viewing at the marina, Edgewater Park and Weaver Park. A tree lighting at Edgewater Park follows.",
+      "title": "Dunedin Holiday Lighted Boat Parade",
+      "town": "Dunedin",
+      "type": "Boat parade",
+      "venue": "Dunedin Marina"
+    },
+    {
+      "address": "Alt 19 and Tarpon Ave, Tarpon Springs, FL",
+      "checked": "2026-11-30",
+      "cost": "Free to browse",
+      "end": "2026-12-12T14:00",
+      "id": "tarpon-second-saturday-market-dec",
+      "link": "https://exploretarponsprings.com/events/list/?tribe-bar-date=2026-12-03",
+      "start": "2026-12-12T09:00",
+      "summary": "The last market of the year downtown, with local vendors, plants, baked goods and gifts. Same morning as the Christmas Parade, so you can do both.",
+      "title": "2nd Saturday Market, Tarpon Springs",
+      "town": "Tarpon Springs",
+      "type": "Market",
+      "venue": "Mother Meres Parking Lot"
+    },
+    {
+      "address": "100 E Tarpon Ave, Tarpon Springs, FL",
+      "checked": "2026-11-30",
+      "cost": "Free",
+      "id": "tarpon-christmas-parade-2026",
+      "link": "https://exploretarponsprings.com/events/list/?tribe-bar-date=2026-12-03",
+      "start": "2026-12-12T10:00",
+      "summary": "The Chamber of Commerce's hometown Christmas parade, with more than 75 local groups, floats, dancers and bands, and a glimpse of Santa.",
+      "title": "Tarpon Springs Christmas Parade",
+      "town": "Tarpon Springs",
+      "type": "Parade",
+      "venue": "Downtown Tarpon Springs"
+    },
+    {
+      "address": "Main St & Douglas Ave, Dunedin, FL",
+      "checked": "2026-11-30",
+      "cost": "Free",
+      "end": "2026-12-12T21:00",
+      "id": "dunedin-holiday-parade-2026",
+      "link": "https://www.dunedin.gov/Events-directory/2026-Events-Meetings/2026-Special-Events/Holiday-Parade-Old-Fashioned-Christmas",
+      "start": "2026-12-12T15:30",
+      "summary": "The parade steps off at 3:30 p.m. heading north on Douglas Ave, then downtown turns into an Old Fashioned Christmas: Clydesdale carriage rides, snow slide, crafts, s'mores, live music in Pioneer Park and Santa at the Dunedin History Museum. Free Jolley Trolley shuttle 2:30 to 9:30 p.m. from the Mease Hospital overflow lot, 722 Virginia St, and Curtis Fundamental, 531 Beltrees St.",
+      "title": "Dunedin Holiday Parade & Old Fashioned Christmas",
+      "town": "Dunedin",
+      "type": "Parade",
+      "venue": "Downtown Dunedin"
+    },
+    {
+      "address": "797 Florida Ave, Palm Harbor, FL",
+      "checked": "2026-11-30",
+      "cost": "Free",
       "dates": [
         {
-          "start": "2026-11-07T10:00",
-          "end": "2026-11-07T21:00"
-        },
-        {
-          "start": "2026-11-08T10:00",
-          "end": "2026-11-08T17:00"
+          "end": "2026-12-19T15:00",
+          "start": "2026-12-19T10:00"
         }
       ],
-      "venue": "Tarpon Springs Sponge Docks",
-      "address": "Dodecanese Blvd & Hill St, Tarpon Springs, FL",
-      "cost": "Free",
-      "summary": "Two-day seafood, arts and crafts festival at the Sponge Docks. Saturday runs late; Sunday wraps up at 5.",
-      "link": "https://sikpromotions.com/applicants/fall/tarpon-springs-seafood-festival",
-      "checked": "2026-10-30"
-    },
-    {
-      "id": "wine-around-palm-harbor-2026",
-      "title": "Wine Around Palm Harbor",
-      "town": "Palm Harbor",
-      "type": "Food & drink",
-      "start": "2026-11-07T16:00",
-      "end": "2026-11-07T19:00",
-      "venue": "Palm Harbor Museum",
-      "address": "2043 Curlew Rd, Palm Harbor, FL",
-      "cost": "$45",
-      "summary": "Outdoor wine and food tasting on the museum grounds, with a table for each of seven historic local communities. Benefits the museum. Sold out — email the museum to ask about availability.",
-      "link": "https://www.palmharbormuseum.com/wine-around-palm-harbor.html",
-      "checked": "2026-10-30"
-    },
-    {
-      "id": "dunedin-celtic-festival-2026",
-      "title": "Dunedin Celtic Festival",
-      "town": "Dunedin",
-      "type": "Festival",
-      "start": "2026-11-21T11:00",
-      "end": "2026-11-21T19:00",
-      "venue": "Highlander Park",
-      "address": "903 Michigan Blvd, Dunedin, FL",
-      "cost": "$20 in advance, $27 at the gate; 12 and under free",
-      "summary": "Dunedin's Scottish heritage on display: music, food and a whisky tasting add-on. Put on by the Dunedin Scottish Arts Foundation.",
-      "link": "https://www.dunedinsafoundation.com/",
-      "checked": "2026-10-22"
-    },
-    {
       "id": "palm-harbor-market-saturdays",
+      "link": "https://palmharborhappenings.com/events/",
+      "summary": "Daytime community market in downtown Palm Harbor. The December 19 date is the Holiday Finale, the last market of 2026, with 75+ vendors, Santa, snow and a toy drive.",
       "title": "Downtown Community Market",
       "town": "Palm Harbor",
       "type": "Market",
-      "dates": [
-        {
-          "start": "2026-11-21T10:00",
-          "end": "2026-11-21T15:00"
-        },
-        {
-          "start": "2026-12-19T10:00",
-          "end": "2026-12-19T15:00"
-        }
-      ],
-      "venue": "Pop Stansell Park",
-      "address": "797 Florida Ave, Palm Harbor, FL",
-      "cost": "Free",
-      "summary": "Daytime community market in downtown Palm Harbor.",
-      "link": "https://palmharborhappenings.com/events/",
-      "checked": "2026-10-22"
+      "venue": "Pop Stansell Park"
     },
     {
-      "id": "dunedin-downtown-market-saturdays",
-      "title": "Dunedin Downtown Market",
-      "town": "Dunedin",
-      "type": "Market",
-      "start": "2026-11-07T09:00",
+      "address": "350 N Spring Blvd, Tarpon Springs, FL",
+      "checked": "2026-11-30",
+      "cost": "Free to watch",
+      "end": "2026-12-19T23:00",
+      "id": "cartin-tarpon-golf-cart-parade-2026",
+      "link": "https://www.eventbrite.com/e/7th-annual-cartin-tarpon-christmas-golf-cart-parade-registration-1980419392715",
+      "start": "2026-12-19T16:00",
+      "summary": "The 7th annual parade of decorated golf carts. Pre-party 4 to 6 p.m., parade starts promptly at 6 p.m. Proceeds benefit the Tarpon Springs Police Shop with a Cop program.",
+      "title": "Cartin' Tarpon Christmas Golf Cart Parade",
+      "town": "Tarpon Springs",
+      "type": "Parade",
+      "venue": "Tarpon Springs Yacht Club"
+    },
+    {
+      "address": "420 Main St, Dunedin, FL 34698",
+      "checked": "2026-11-30",
+      "cost": "Free",
       "end": "2026-11-07T14:00",
-      "repeat": "weekly",
-      "until": "2027-06-26",
-      "venue": "John L. Lawrence Pioneer Park",
-      "address": "420 Main St, Dunedin, FL 34698",
-      "cost": "Free",
-      "summary": "Main season market in downtown Dunedin, Fridays and Saturdays from November through June in Pioneer Park on Main Street. A good ride-to stop on the Pinellas Trail.",
+      "id": "dunedin-downtown-market-saturdays",
       "link": "https://www.visitstpeteclearwater.com/event/dunedin-downtown-market-saturdays/54881",
-      "checked": "2026-10-31"
-    },
-    {
-      "id": "dunedin-downtown-market-fridays",
+      "repeat": "weekly",
+      "start": "2026-11-07T09:00",
+      "summary": "Main season market in downtown Dunedin, Fridays and Saturdays from November through June in Pioneer Park on Main Street. A good ride-to stop on the Pinellas Trail. Saturday markets confirmed through January 2, 2027.",
       "title": "Dunedin Downtown Market",
       "town": "Dunedin",
       "type": "Market",
-      "start": "2026-11-06T09:00",
-      "end": "2026-11-06T14:00",
-      "repeat": "weekly",
-      "until": "2027-06-25",
-      "venue": "John L. Lawrence Pioneer Park",
+      "until": "2027-06-26",
+      "venue": "John L. Lawrence Pioneer Park"
+    },
+    {
       "address": "420 Main St, Dunedin, FL 34698",
+      "checked": "2026-11-30",
       "cost": "Free",
-      "summary": "Main season market in downtown Dunedin, Fridays and Saturdays from November through June in Pioneer Park on Main Street. This is the Friday listing. A good ride-to stop on the Pinellas Trail.",
+      "end": "2026-11-06T14:00",
+      "id": "dunedin-downtown-market-fridays",
       "link": "https://www.tampabaymarkets.com/dunedin-downtown-market",
-      "checked": "2026-10-31"
+      "repeat": "weekly",
+      "start": "2026-11-06T09:00",
+      "summary": "Main season market in downtown Dunedin, Fridays and Saturdays from November through June in Pioneer Park on Main Street. This is the Friday listing. A good ride-to stop on the Pinellas Trail. Holiday note: the organizer lists no holiday exceptions, and whether the market runs on Fri Dec 25 and Fri Jan 1 is unconfirmed, so check before riding out those days.",
+      "title": "Dunedin Downtown Market",
+      "town": "Dunedin",
+      "type": "Market",
+      "until": "2027-06-25",
+      "venue": "John L. Lawrence Pioneer Park"
     }
-  ]
+  ],
+  "region": "Pinellas Trail: Clearwater to Tarpon Springs",
+  "updated": "2026-11-30"
 }
